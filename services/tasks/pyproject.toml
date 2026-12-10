@@ -10,7 +10,7 @@ packages = [{include = "tasks", from = "src"}]
 
 [tool.poetry.dependencies]
 python = ">=3.11"
-django = ">=5.2,<6.0"
+django = ">=5.2.17,<6.0"
 djangorestframework = ">=3.16.0,<4.0.0"
 psycopg2-binary = ">=2.9.10,<3.0.0"
 drf-spectacular = ">=0.28.0,<0.29.0"
